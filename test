@@ -1,0 +1,48 @@
+<style>
+/* =========================================
+   LP全体共通スタイル
+========================================= */
+.lp-wrapper {
+  font-family: 'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', Meiryo, sans-serif;
+  color: #333;
+  line-height: 1.8;
+  letter-spacing: 0.05em;
+}
+
+.lp-wrapper .lp-section {
+  padding: 60px 20px;
+}
+
+.lp-wrapper .lp-container {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.lp-wrapper .lp-section-title {
+  text-align: center;
+  font-size: 1.8rem;
+  color: #d35400; /* 自分らしい人生（オレンジ） */
+  margin-bottom: 40px;
+  font-weight: bold;
+}
+
+.lp-wrapper .lp-btn {
+  display: inline-block;
+  background-color: #f5a623;
+  color: #fff;
+  padding: 15px 40px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 1.2rem;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 6px rgba(245, 166, 35, 0.3);
+}
+
+.lp-wrapper .lp-btn:hover {
+  background-color: #e6951a;
+  transform: translateY(-2px);
+  color: #fff;
+}
+
+/* =========================…
